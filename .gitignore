@@ -1,0 +1,4 @@
+day.local.*
+__pycache__/
+.env*
+*.log
